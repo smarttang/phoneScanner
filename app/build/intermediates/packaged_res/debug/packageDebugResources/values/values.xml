@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#0F1419</color>
+    <color name="divider">#2D3B4F</color>
+    <color name="on_background">#E8ECF1</color>
+    <color name="on_surface">#CBD2D9</color>
+    <color name="on_surface_variant">#8B9AAB</color>
+    <color name="primary">#0066B3</color>
+    <color name="primary_dark">#004C8C</color>
+    <color name="primary_light">#3385C6</color>
+    <color name="risk_high">#E53935</color>
+    <color name="risk_low">#43A047</color>
+    <color name="risk_medium">#FB8C00</color>
+    <color name="risk_safe">#1E88E5</color>
+    <color name="surface">#1A2332</color>
+    <color name="surface_variant">#243447</color>
+    <string name="app_name">隐私洞察</string>
+    <style name="Theme.PrivaScope" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:navigationBarColor">@color/background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+    </style>
+</resources>

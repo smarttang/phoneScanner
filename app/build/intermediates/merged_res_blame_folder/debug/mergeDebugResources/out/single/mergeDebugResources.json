@@ -1,0 +1,54 @@
+[
+    {
+        "merged": "/Users/smarttang/.gradle/daemon/9.0-milestone-1/com.phonescanner.app-debug-33:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/Users/smarttang/.gradle/daemon/9.0-milestone-1/com.phonescanner.app-main-35:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/Users/smarttang/.gradle/daemon/9.0-milestone-1/com.phonescanner.app-debug-33:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/Users/smarttang/.gradle/daemon/9.0-milestone-1/com.phonescanner.app-main-35:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.phonescanner.app-debug-33:/layout_activity_main.xml.flat",
+        "source": "com.phonescanner.app-main-35:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/smarttang/.gradle/daemon/9.0-milestone-1/com.phonescanner.app-debug-33:/layout_activity_main.xml.flat",
+        "source": "/Users/smarttang/.gradle/daemon/9.0-milestone-1/com.phonescanner.app-main-35:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/smarttang/.gradle/daemon/9.0-milestone-1/com.phonescanner.app-debug-33:/layout_item_app_report.xml.flat",
+        "source": "/Users/smarttang/.gradle/daemon/9.0-milestone-1/com.phonescanner.app-main-35:/layout/item_app_report.xml"
+    },
+    {
+        "merged": "/Users/smarttang/.gradle/daemon/9.0-milestone-1/com.phonescanner.app-debug-33:/drawable_ic_back.xml.flat",
+        "source": "/Users/smarttang/.gradle/daemon/9.0-milestone-1/com.phonescanner.app-main-35:/drawable/ic_back.xml"
+    },
+    {
+        "merged": "/Users/smarttang/.gradle/daemon/9.0-milestone-1/com.phonescanner.app-debug-33:/drawable_ic_scan.xml.flat",
+        "source": "/Users/smarttang/.gradle/daemon/9.0-milestone-1/com.phonescanner.app-main-35:/drawable/ic_scan.xml"
+    },
+    {
+        "merged": "/Users/smarttang/.gradle/daemon/9.0-milestone-1/com.phonescanner.app-debug-33:/drawable_bg_app_item.xml.flat",
+        "source": "/Users/smarttang/.gradle/daemon/9.0-milestone-1/com.phonescanner.app-main-35:/drawable/bg_app_item.xml"
+    },
+    {
+        "merged": "/Users/smarttang/.gradle/daemon/9.0-milestone-1/com.phonescanner.app-debug-33:/layout_activity_detailed_report.xml.flat",
+        "source": "/Users/smarttang/.gradle/daemon/9.0-milestone-1/com.phonescanner.app-main-35:/layout/activity_detailed_report.xml"
+    },
+    {
+        "merged": "/Users/smarttang/.gradle/daemon/9.0-milestone-1/com.phonescanner.app-debug-33:/layout_activity_report.xml.flat",
+        "source": "/Users/smarttang/.gradle/daemon/9.0-milestone-1/com.phonescanner.app-main-35:/layout/activity_report.xml"
+    },
+    {
+        "merged": "/Users/smarttang/.gradle/daemon/9.0-milestone-1/com.phonescanner.app-debug-33:/drawable_ic_launcher_background.xml.flat",
+        "source": "/Users/smarttang/.gradle/daemon/9.0-milestone-1/com.phonescanner.app-main-35:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "/Users/smarttang/.gradle/daemon/9.0-milestone-1/com.phonescanner.app-debug-33:/xml_data_extraction_rules.xml.flat",
+        "source": "/Users/smarttang/.gradle/daemon/9.0-milestone-1/com.phonescanner.app-main-35:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "/Users/smarttang/.gradle/daemon/9.0-milestone-1/com.phonescanner.app-debug-33:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/Users/smarttang/.gradle/daemon/9.0-milestone-1/com.phonescanner.app-main-35:/drawable/ic_launcher_foreground.xml"
+    }
+]

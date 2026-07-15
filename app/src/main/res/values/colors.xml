@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- McKinsey/BMW 风格 - 专业深色主题 -->
+    <color name="primary">#0066B3</color>
+    <color name="primary_dark">#004C8C</color>
+    <color name="primary_light">#3385C6</color>
+    
+    <color name="background">#0F1419</color>
+    <color name="surface">#1A2332</color>
+    <color name="surface_variant">#243447</color>
+    
+    <color name="on_background">#E8ECF1</color>
+    <color name="on_surface">#CBD2D9</color>
+    <color name="on_surface_variant">#8B9AAB</color>
+    
+    <color name="risk_high">#E53935</color>
+    <color name="risk_medium">#FB8C00</color>
+    <color name="risk_low">#43A047</color>
+    <color name="risk_safe">#1E88E5</color>
+    
+    <color name="divider">#2D3B4F</color>
+</resources>

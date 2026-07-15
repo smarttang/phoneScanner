@@ -1,0 +1,7 @@
+#Wed Feb 18 23:16:40 CST 2026
+base.0=/Users/smarttang/app/PhoneScanner/app/build/intermediates/dex/debugAndroidTest/mergeProjectDexDebugAndroidTest/0/classes.dex
+base.1=/Users/smarttang/app/PhoneScanner/app/build/intermediates/dex/debugAndroidTest/mergeProjectDexDebugAndroidTest/9/classes.dex
+path.0=0/classes.dex
+path.1=9/classes.dex
+renamed.0=classes.dex
+renamed.1=classes2.dex
